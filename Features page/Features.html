@@ -1,0 +1,455 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>EDSA PowerPulse — Priority Grid Tiers & Household Tools</title>
+  <link rel="stylesheet" href="features.css">
+</head>
+<body>
+
+  <div class="alert-bar alert-bar--warning">
+    CLOSED-LOOP WEB SYSTEM — All Alerts, Ticket Replies &amp;
+    Receipts Happen Directly Inside EDSA PowerPulse
+  </div>
+
+  <header class="navbar">
+    <div class="container navbar__inner">
+
+      <a href="../Index Folder/index.html" class="navbar__brand">
+        EDSA PowerPulse
+      </a>
+
+      <nav class="nav-links" aria-label="Main Navigation">
+        <a href="../Index Folder/index.html">Home</a>
+        <a href="features.html" class="active">Features</a>
+        <a href="../Payments page/payments.html">Payments</a>
+        <a href="../Grid and Maintenance page/grid.html">
+          Grid &amp; Maintenance
+        </a>
+        <a href="../Contact page/contact.html">Contact</a>
+      </nav>
+
+      <div class="navbar__actions">
+        <a href="staff.html" class="btn-outline-light">
+          Staff Control Panel
+        </a>
+      </div>
+
+    </div>
+  </header>
+
+  <section class="page-hero">
+    <div class="container page-hero__inner">
+
+      <h1 class="page-hero__title">
+        Priority Grid Tiers &amp; Household Tools
+      </h1>
+
+      <p class="page-hero__subtitle">
+        Visualizing how EDSA protects hospitals, factories,
+        and shared compound households across Sierra Leone.
+      </p>
+
+      <div>
+        <a href="#bill-splitter" class="btn-primary">
+          Jump to Compound Bill Splitter
+        </a>
+      </div>
+
+    </div>
+  </section>
+
+  <main class="features-main">
+    <div class="container">
+
+      <section class="showcase-section" aria-labelledby="tiers-heading">
+
+        <h2 id="tiers-heading" class="section-heading">
+          EDSA Priority Feeder Tiers (Visual Showcase)
+        </h2>
+
+        <div class="tiers-grid">
+
+          <article class="tier-card">
+
+            <div class="tier-card__media">
+              <img
+                src="../Images/img6.jpeg"
+                alt="Connaught Hospital critical lifeline power supply"
+              >
+            </div>
+
+            <div class="tier-card__body">
+
+              <span class="badge badge--blue">
+                TIER 1 — LIFELINE
+              </span>
+
+              <h3 class="tier-card__title">
+                Hospitals &amp; Emergency
+              </h3>
+
+              <p class="tier-card__text">
+                Connaught Hospital &amp; referral centers
+                receive protected uninterrupted supply.
+              </p>
+
+            </div>
+          </article>
+
+          <article class="tier-card">
+
+            <div class="tier-card__media">
+              <img
+                src="../Images/img7.jpeg"
+                alt="Industrial and commercial 11kV feeder substation"
+              >
+            </div>
+
+            <div class="tier-card__body">
+
+              <span class="badge badge--amber">
+                TIER 2 / 3 — INDUSTRIAL
+              </span>
+
+              <h3 class="tier-card__title">
+                Factories &amp; Commercial Hubs
+              </h3>
+
+              <p class="tier-card__text">
+                Dedicated 11kV feeders with 2-hour early
+                maintenance advisories.
+              </p>
+
+            </div>
+          </article>
+
+          <article class="tier-card">
+
+            <div class="tier-card__media">
+              <img
+                src="../Images/img8.jpeg"
+                alt="Freetown residential compound house with shared meter setup"
+              >
+            </div>
+
+            <div class="tier-card__body">
+
+              <span class="badge badge--green">
+                TIER 4 — RESIDENTIAL
+              </span>
+
+              <h3 class="tier-card__title">
+                Homes &amp; Shared Compounds
+              </h3>
+
+              <p class="tier-card__text">
+                15-min cut-off warnings, 2-min surge guard
+                &amp; shared meter bill splitting.
+              </p>
+
+            </div>
+          </article>
+
+        </div>
+      </section>
+
+      <section class="highlights-grid" aria-label="Core Protection Tools">
+
+        <article class="info-card">
+
+          <h3 class="info-card__title">
+            15-Min Pre-Outage &amp; 2-Min Surge Guard
+          </h3>
+
+          <p class="info-card__text">
+            Live top banners and saved-zone alerts warn
+            households 15 minutes before disconnection
+            and hold a 2-minute stabilization notice
+            on power return.
+          </p>
+
+          <span class="info-card__tag">
+            WEB-NATIVE ALERT ENGINE
+          </span>
+
+        </article>
+
+        <article class="info-card">
+
+          <h3 class="info-card__title">
+            Crowd-Confirmed Street Faults &amp; Ticket Vault
+          </h3>
+
+          <p class="info-card__text">
+            Neighbors confirm downed wires or sparking poles
+            on the same feeder, while every ticket and
+            20-digit STS token stays saved inside the portal.
+          </p>
+
+          <span class="info-card__tag">
+            CLOSED-LOOP ACCOUNTABILITY
+          </span>
+
+        </article>
+
+      </section>
+
+      <section
+        id="bill-splitter"
+        class="splitter-panel"
+        aria-labelledby="splitter-heading"
+      >
+
+        <div class="splitter-panel__header">
+
+          <h2 id="splitter-heading" class="splitter-panel__title">
+            Compound House "Shared-Meter" Bill &amp; Token Splitter
+          </h2>
+
+          <p class="splitter-panel__subtitle">
+            Divide shared SLE prepaid meter top-ups fairly
+            among compound households using the same meter box.
+          </p>
+
+        </div>
+
+        <div class="splitter-grid">
+
+          <div class="splitter-controls">
+
+            <div class="form-group">
+
+              <label for="tokenAmount">
+                Total Token / Bill Amount (SLE)
+              </label>
+
+              <input
+                type="number"
+                id="tokenAmount"
+                value="600"
+                min="0.01"
+                step="0.01"
+                placeholder="e.g., 600.00"
+                required
+              >
+
+            </div>
+
+            <div class="form-group">
+
+              <label for="householdCount">
+                Shared Households in Compound
+              </label>
+
+              <input
+                type="number"
+                id="householdCount"
+                value="4"
+                min="1"
+                max="20"
+                step="1"
+                placeholder="e.g., 4"
+                required
+              >
+
+            </div>
+
+            <button
+              type="button"
+              id="calculateSplitBtn"
+              class="btn-primary btn-split"
+            >
+              Calculate Equal Split
+            </button>
+
+            <p id="errorMessage" class="error-message" role="alert"></p>
+
+            <div class="breakdown-box" aria-live="polite">
+
+              <h4 class="breakdown-box__title">
+                Split Breakdown Summary
+              </h4>
+
+              <ul id="breakdownList" class="breakdown-list">
+                <li>Household A: 150.00 SLE</li>
+                <li>Household B: 150.00 SLE</li>
+                <li>Household C: 150.00 SLE</li>
+                <li>Household D: 150.00 SLE</li>
+              </ul>
+
+              <p id="totalAllocated" class="breakdown-box__total">
+                Total Allocated: 600.00 SLE / 600.00 SLE
+              </p>
+
+            </div>
+
+          </div>
+
+          <aside class="setup-card">
+
+            <h3 class="setup-card__title">
+              Real-World Compound Meter Setup (Freetown)
+            </h3>
+
+            <div class="setup-card__media">
+              <img
+                src="../Images/img5.jpeg"
+                alt="Real-world shared compound meter box setup in Freetown"
+              >
+            </div>
+
+            <p class="setup-card__text">
+
+              <strong>Why Compound Splitting Matters:</strong>
+              <br>
+
+              Multiple families living in one compound often
+              share prepaid meters on the outer wall.
+              PowerPulse is designed to help tenants track
+              contributions and verify shared token receipts.
+
+            </p>
+
+            <div class="setup-card__pill">
+              Transparent Digital Ledger for Tenants &amp; Landlords
+            </div>
+
+          </aside>
+
+        </div>
+      </section>
+
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+
+      <div class="footer-top">
+
+        <div class="footer-brand">
+
+          <span class="footer-logo-icon" aria-hidden="true">
+            &#9889;
+          </span>
+
+          <span class="footer-brand__name">
+            EDSA PowerPulse
+          </span>
+
+        </div>
+
+        <nav class="footer-links" aria-label="Footer Navigation">
+
+          <a href="../Index Folder/index.html">Home</a>
+          <span>&bull;</span>
+
+          <a href="features.html">Features</a>
+          <span>&bull;</span>
+
+          <a href="../Payments page/payments.html">Payments</a>
+          <span>&bull;</span>
+
+          <a href="../Grid and Maintenance page/grid.html">
+            Grid &amp; Maintenance
+          </a>
+          <span>&bull;</span>
+
+          <a href="../Contact page/contact.html">Contact</a>
+          <span>&bull;</span>
+
+          <a href="staff.html">Staff Control Panel</a>
+
+        </nav>
+
+      </div>
+
+      <hr class="footer-divider">
+
+      <p class="footer-credit">
+        Platform Powered by EDSA ICT.
+        Developed by Joseph Lawrence Kromanson — Capstone Project.
+      </p>
+
+    </div>
+  </footer>
+
+  <script>
+
+    const amountInput = document.getElementById("tokenAmount");
+    const countInput = document.getElementById("householdCount");
+    const calcBtn = document.getElementById("calculateSplitBtn");
+    const breakdownList = document.getElementById("breakdownList");
+    const totalAllocated = document.getElementById("totalAllocated");
+    const errorMessage = document.getElementById("errorMessage");
+
+    function calculateSplit() {
+
+      const amount = Number(amountInput.value);
+      const count = Number(countInput.value);
+
+      errorMessage.textContent = "";
+
+      if (!amountInput.checkValidity() ||
+          !Number.isFinite(amount) ||
+          amount <= 0) {
+
+        errorMessage.textContent =
+          "Please enter a valid bill amount.";
+
+        return;
+      }
+
+      if (!Number.isInteger(count) ||
+          count < 1 ||
+          count > 20) {
+
+        errorMessage.textContent =
+          "Please enter between 1 and 20 households.";
+
+        return;
+      }
+
+      const totalCents = Math.round(amount * 100);
+
+      if (!Number.isSafeInteger(totalCents)) {
+        errorMessage.textContent = "The amount is too large.";
+        return;
+      }
+
+      const baseShare = Math.floor(totalCents / count);
+      const remainder = totalCents % count;
+
+      const letters = "ABCDEFGHIJKLMNOPQRSTUVWXYZ";
+
+      breakdownList.innerHTML = "";
+
+      let allocated = 0;
+
+      for (let i = 0; i < count; i++) {
+
+        const share = baseShare + (i < remainder ? 1 : 0);
+
+        const item = document.createElement("li");
+
+        item.textContent =
+          `Household ${letters[i]}: ${(share / 100).toFixed(2)} SLE`;
+
+        breakdownList.appendChild(item);
+
+        allocated += share;
+      }
+
+      totalAllocated.textContent =
+        `Total Allocated: ${(allocated / 100).toFixed(2)} SLE / ${amount.toFixed(2)} SLE`;
+
+    }
+
+    calcBtn.addEventListener("click", calculateSplit);
+
+  </script>
+
+</body>
+</html>
