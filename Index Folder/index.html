@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>EDSA PowerPulse — Real-Time Grid Transparency</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="index.css" />
+</head>
+<body>
+
+  <!-- Top Alert Ticker -->
+  <div class="alert-bar alert-bar--warning">
+    <a href="grid.html">
+      15-Min Cut-Off Warning — Lumley &amp; Aberdeen Feeders | Unplug Sensitive Appliances | View Active Alerts &gt;
+    </a>
+  </div>
+
+  <!-- Main Navigation Header -->
+  <header class="navbar">
+    <div class="container navbar__inner">
+      <a href="index.html" class="brand">
+        <span class="brand__icon">⚡</span>
+        <span class="brand__name">EDSA PowerPulse</span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary Navigation">
+        <a href="index.html" class="nav-links__item active">Home</a>
+        <a href="features.html" class="nav-links__item">Features</a>
+        <a href="payments.html" class="nav-links__item">Payments</a>
+        <a href="grid.html" class="nav-links__item">Grid &amp; Maintenance</a>
+        <a href="contact.html" class="nav-links__item">Contact</a>
+      </nav>
+
+      <div class="navbar__actions">
+        <a href="staff.html" class="btn-staff">Staff Control Panel</a>
+        <span class="user-avatar" title="Joseph Lawrence Kromanson">JK</span>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="container hero__grid">
+
+      <!-- Left Card: 3-Step Meter Process -->
+      <aside class="hero-side-card hero-side-card--left">
+        <div class="hero-side-card__media">
+          <img src="file:///C:/Users/Joseph%20L%20Kromanson/Desktop/EDSA_Power Pulse/Images/img1.jpeg" alt="Step 1 Purchase Meter, Step 2 Expert Installation, Step 3 Top Up and Power On" />
+        </div>
+        <div class="hero-side-card__caption-bar">
+          EDSA HQ &amp; Substation — Freetown
+        </div>
+      </aside>
+
+      <!-- Center: Main Grid Transparency & Feeder Lookup -->
+      <div class="hero-center">
+        <h1 class="hero-center__title">
+          Welcome to EDSA PowerPulse —<br />
+          <span>Real-Time Grid Transparency</span>
+        </h1>
+        <p class="hero-center__subtitle">
+          Check light status, pay meters via Orange/AfriMoney, report faults &amp; protect appliances.
+        </p>
+
+        <form class="feeder-search" action="grid.html" method="get">
+          <input
+            type="text"
+            name="feeder"
+            placeholder="Enter street or feeder (e.g. Lumley, Congo Cross)..."
+            aria-label="Enter street or feeder"
+          />
+          <button type="submit" class="btn btn--primary">Check Status</button>
+        </form>
+
+        <!-- Active Feeder Status Panel -->
+        <div class="feeder-status-box">
+          <span class="badge badge--green">POWER ACTIVE</span>
+          <h2 class="feeder-status-box__title">Wilberforce Hill Station Feeder</h2>
+          <p class="feeder-status-box__meta">Feeder ID: WBH-003 | Last Verified: 2 mins ago</p>
+
+          <div class="feeder-status-box__details">
+            <p><strong>Supply Window:</strong> 18:00 – 00:00 (3 hrs remaining)</p>
+            <p class="status-stable">Voltage State: STABLE (2-Min Surge Guard Armed)</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Right Card: Tier 1 Hospital Shield -->
+      <aside class="hero-side-card hero-side-card--right">
+        <div class="hero-side-card__media">
+          <img src="file:///C:/Users/Joseph%20L%20Kromanson/Desktop/EDSA_Power Pulse/Images/img2.jpeg" alt="Connaught Hospital Freetow
+        </div>
+        <div class="hero-side-card__body">
+          <span class="badge badge--blue-soft">TIER 1 HOSPITAL SHIELD: PROTECTED</span>
+          <h3>Connaught &amp; Ola During</h3>
+          <p>Dedicated standby feeder line active. Zero unscheduled load-shedding.</p>
+          <div class="hero-side-card__pill">
+            Active Feeders Online: <strong>14 / 22 Nationwide</strong>
+          </div>
+        </div>
+      </aside>
+
+    </div>
+  </section>
+
+  <!-- Main Content -->
+  <main class="main-content">
+    <div class="container">
+
+      <!-- 4 Quick-Action Feature Cards -->
+      <section class="section">
+        <div class="grid-4">
+          <article class="card feature-card">
+            <div class="feature-card__img">
+              <img src="file:///C:/Users/Joseph%20L%20Kromanson/Desktop/EDSA_Power Pulse/Images/img8.jpeg" alt="EDSA PowerPulse grid and power infrastructure" />
+            </div>
+            <div class="feature-card__body">
+              <h3>Buy Tokens &amp; Meter Pay</h3>
+              <p>Pay via Orange Money, AfriMoney or Bank Transfer &amp; save STS receipts.</p>
+              <a href="payments.html" class="btn btn--primary btn--sm">Access Payments &gt;</a>
+            </div>
+          </article>
+
+          <article class="card feature-card">
+            <div class="feature-card__img">
+              <img src="file:///C:/Users/Joseph%20L%20Kromanson/Desktop/EDSA_Power Pulse/Images/img4.jpeg" alt="EDSA Grid Control Room" />
+            </div>
+            <div class="feature-card__body">
+              <h3>Why Is My Light Off?</h3>
+              <p>Check load-rationing schedules, ask EDSA dispatch &amp; confirm street faults.</p>
+              <a href="grid.html" class="btn btn--primary btn--sm">Check Outages &amp; Faults &gt;</a>
+            </div>
+          </article>
+
+          <article class="card feature-card">
+            <div class="feature-card__img">
+              <img src="file:///C:/Users/Joseph%20L%20Kromanson/Desktop/EDSA_Power Pulse/Images/img5.jpeg" alt="Shared Compound House Meter Setup" />
+            </div>
+            <div class="feature-card__body">
+              <h3>Split Compound Bill</h3>
+              <p>Divide shared compound meter costs fairly among households &amp; tenants.</p>
+              <a href="features.html#splitter" class="btn btn--primary btn--sm">Calculate Share &gt;</a>
+            </div>
+          </article>
+
+          <article class="card feature-card">
+            <div class="feature-card__img">
+              <img src="file:///C:/Users/Joseph%20L%20Kromanson/Desktop/EDSA_Power Pulse/Images/img6.jpeg" alt="EDSA Electricity Token Payment
+            </div>
+            <div class="feature-card__body">
+              <h3>Contact &amp; Support Desk</h3>
+              <p>Submit inquiries and track official EDSA staff replies inside the portal.</p>
+              <a href="contact.html" class="btn btn--primary btn--sm">Reach Support &gt;</a>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- Live Zone & Load-Rationing Snapshot -->
+      <section class="section">
+        <div class="section-header">
+          <h2>Live Zone &amp; Load-Rationing Snapshot</h2>
+          <a href="grid.html" class="section-header__link">View Full Schedule -&gt;</a>
+        </div>
+
+        <div class="grid-3">
+          <!-- Column 1: Power Active Zones -->
+          <div class="card snapshot-card">
+            <h3 class="snapshot-card__heading text-green">● Power Active Zones</h3>
+            <ul class="zone-list">
+              <li>• Wilberforce / Hill Station</li>
+              <li>• Congo Cross / Kingtom</li>
+              <li>• Central Freetown</li>
+              <li>• Bo Town Central</li>
+            </ul>
+          </div>
+
+          <!-- Column 2: Active Rationing / Warnings -->
+          <div class="card snapshot-card">
+            <h3 class="snapshot-card__heading text-amber">▲ Active Rationing / Warnings</h3>
+            <ul class="rationing-list">
+              <li>
+                <span>Lumley Feeder</span>
+                <span class="tag tag--amber">Cut-off in 14m</span>
+              </li>
+              <li>
+                <span>Aberdeen Feeder</span>
+                <span class="tag tag--amber">Pre-outage alert</span>
+              </li>
+              <li>
+                <span>Kissy / Wellington</span>
+                <span class="tag tag--gray">Rationing active</span>
+              </li>
+              <li>
+                <span>Makeni Sector 2</span>
+                <span class="tag tag--gray">Rationing active</span>
+              </li>
+            </ul>
+          </div>
+
+          <!-- Column 3: Upcoming Rotation Cycle -->
+          <div class="card snapshot-card">
+            <h3 class="snapshot-card__heading text-blue">↻ Upcoming Rotation Cycle</h3>
+            <ul class="rotation-list">
+              <li>
+                <span>Murray Town</span>
+                <span class="time-pill">22:00 GMT</span>
+              </li>
+              <li>
+                <span>Goderich / Peninsular</span>
+                <span class="time-pill">23:00 GMT</span>
+              </li>
+              <li>
+                <span>Kenema Township</span>
+                <span class="time-pill">00:00 GMT</span>
+              </li>
+              <li>
+                <span>Port Loko Central</span>
+                <span class="time-pill">01:00 GMT</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- How EDSA PowerPulse Protects Your Home & Hospitals -->
+      <section class="section">
+        <div class="section-header">
+          <h2>How EDSA PowerPulse Protects Your Home &amp; Hospitals</h2>
+        </div>
+
+        <div class="grid-2">
+          <div class="card info-highlight-card">
+            <div class="info-highlight-card__icon info-highlight-card__icon--amber">⚡</div>
+            <div>
+              <h3>Home Appliance Surge Guard</h3>
+              <p>
+                15-minute warning alerts posted before feeder disconnection + 2-minute stabilization hold upon power return to prevent appliance burnout.
+              </p>
+            </div>
+          </div>
+
+          <div class="card info-highlight-card">
+            <div class="info-highlight-card__icon info-highlight-card__icon--blue">🛡️</div>
+            <div>
+              <h3>Tier 1 Priority Facility Protection</h3>
+              <p>
+                Continuous feeder monitoring and 2-hour early maintenance advisories for hospitals, security hubs, and critical public infrastructure.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Powering Communities & Lifelines Across Sierra Leone -->
+      <section class="section">
+        <div class="section-header">
+          <h2>Powering Communities &amp; Lifelines Across Sierra Leone</h2>
+        </div>
+
+        <div class="grid-2">
+          <article class="card showcase-card">
+            <div class="showcase-card__img">
+              <img src="file:///C:/Users/Joseph%20L%20Kromanson/Desktop/EDSA_Power Pulse/Images/img7.jpeg" alt="Freetown neighborhood evening lighting" />
+            </div>
+            <div class="showcase-card__body">
+              <h3>Freetown &amp; Provincial Neighborhood Coverage</h3>
+              <p>Reliable evening feeder tracking for shops, markets, and hillside homes.</p>
+            </div>
+          </article>
+
+          <article class="card showcase-card">
+            <div class="showcase-card__img">
+              <img src="file:///C:/Users/Joseph%20L%20Kromanson/Desktop/EDSA_Power Pulse/Images/img8.jpeg" alt="EDSA PowerPulse grid and power infrastructure" />
+            </div>
+            <div class="showcase-card__body">
+              <h3>Connaught Hospital — Tier 1 Lifeline Priority</h3>
+              <p>Protected critical care feeder monitored 24/7 by EDSA dispatch.</p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- Bottom Live Stats Bar -->
+      <section class="section">
+        <div class="card stats-bar">
+          <div class="stats-bar__item">
+            <span class="stat-dark">1,250 SLE Tokens Vended (24h)</span>
+          </div>
+          <div class="stats-bar__item">
+            <span class="stat-amber">18 Active Grid Alerts</span>
+          </div>
+          <div class="stats-bar__item">
+            <span class="stat-blue">142 In-Site Tickets Resolved</span>
+          </div>
+          <div class="stats-bar__item">
+            <span class="stat-green">100% Hospital Shield</span>
+          </div>
+        </div>
+      </section>
+
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__top">
+        <a href="index.html" class="brand">
+          <span class="brand__icon">⚡</span>
+          <span class="brand__name">EDSA PowerPulse</span>
+        </a>
+        <nav class="footer__links" aria-label="Footer Navigation">
+          <a href="index.html">Home</a>
+          <span>•</span>
+          <a href="features.html">Features</a>
+          <span>•</span>
+          <a href="payments.html">Payments</a>
+          <span>•</span>
+          <a href="grid.html">Grid &amp; Maintenance</a>
+          <span>•</span>
+          <a href="contact.html">Contact</a>
+          <span>•</span>
+          <a href="staff.html">Staff Control Panel</a>
+        </nav>
+      </div>
+
+      <hr class="footer__divider" />
+
+      <p class="footer__copy">
+        Platform Powered by EDSA ICT. Developed by Joseph Lawrence Kromanson — Capstone Project.
+      </p>
+    </div>
+  </footer>
+
+</body>
+</html>
