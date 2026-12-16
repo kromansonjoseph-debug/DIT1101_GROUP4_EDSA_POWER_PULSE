@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>EDSA PowerPulse — EDSA Staff Control Panel</title>
+  <link rel="stylesheet" href="./staff.css" />
+</head>
+<body>
+
+  <!-- Top Alert Bar -->
+  <div class="alert-bar alert-bar--warning">
+    STAFF OPERATIONS MODE — Role-Based Control &bull; All Broadcasts &amp; Replies Recorded in Immutable Audit Log
+  </div>
+
+  <!-- Navigation Header -->
+  <header class="navbar">
+    <div class="container navbar__inner">
+      <a href="../Index/index.html" class="navbar__brand">EDSA PowerPulse</a>
+
+      <nav class="nav-links" aria-label="Main Navigation">
+        <a href="../Index Folder/index.html">Home</a>
+        <a href="../Features page/features.html">Features</a>
+        <a href="../Payments page/payments.html">Payments</a>
+        <a href="../Grid and Maintenance page/grid.html">Grid &amp; Maintenance</a>
+        <a href="../Contact/contact.html">Contact</a>
+        <a href="../Staff/staff.html">Staff</a>
+      </nav>
+
+      <div class="navbar__actions">
+        <a href="./staff.html" class="btn-amber-outline active">Staff Control Panel</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Page Hero Banner -->
+  <section class="page-hero">
+    <div class="container page-hero__inner">
+      <h1 class="page-hero__title">EDSA Staff Control Panel</h1>
+      <p class="page-hero__subtitle">
+        Broadcast 15-minute cut-off and 2-minute surge warnings, answer in-site tickets, verify payments &amp; audit logs.
+      </p>
+    </div>
+  </section>
+
+  <!-- Main Content -->
+  <main class="staff-main">
+    <div class="container">
+
+      <!-- Top Two-Column Operations Cards -->
+      <section class="top-ops-grid" aria-label="Control Console and Operations Hub">
+        <article class="ops-card">
+          <div class="ops-card__media">
+            <img src="../Images/img4.jpeg" alt="Grid control console displaying live feeder telemetry" />
+          </div>
+          <p class="ops-card__caption">
+            Grid Control Console — Live Feeder Telemetry
+          </p>
+        </article>
+
+        <article class="ops-card">
+          <div class="ops-card__media">
+            <img src="../Images/img10.jpeg" alt="EDSA HQ operations and substation dispatch workflow guide" />
+          </div>
+          <p class="ops-card__caption">
+            EDSA HQ Operations &amp; Substation Dispatch Hub
+          </p>
+        </article>
+      </section>
+
+      <!-- Middle Two-Column Broadcast & SLA Queue -->
+      <section class="console-grid" aria-label="Grid Alert Broadcaster and Tickets Queue">
+
+        <!-- Left: Broadcast In-Site Grid Alert -->
+        <div class="panel-card">
+          <h2 class="card-heading">Broadcast In-Site Grid Alert</h2>
+
+          <form id="broadcastForm" class="broadcast-form">
+            <div class="form-group">
+              <label for="targetFeeder">Target Feeder / Zone</label>
+              <input
+                type="text"
+                id="targetFeeder"
+                value="Lumley &amp; Aberdeen Feeders (LMA-007)"
+              />
+            </div>
+
+            <div class="form-group">
+              <label for="alertType">Alert Type</label>
+              <input
+                type="text"
+                id="alertType"
+                value="15-Minute Pre-Outage Cut-Off Warning"
+              />
+            </div>
+
+            <div class="form-group">
+              <label for="alertMessage">Banner &amp; Notification Message</label>
+              <textarea id="alertMessage" rows="3">Scheduled load-rationing in 15 mins. Unplug sensitive appliances. Tier 1 Hospital Shield remains active on standby line.</textarea>
+            </div>
+
+            <div class="btn-row">
+              <button type="submit" id="publishNowBtn" class="btn-amber-solid">
+                Publish to Website Now
+              </button>
+              <button type="button" id="surgeGuardBtn" class="btn-green-solid">
+                Send 2-Min Surge Guard
+              </button>
+            </div>
+
+            <p class="broadcast-note">
+              Updates top banner, saved-zone feeds, and browser notifications immediately.
+            </p>
+          </form>
+        </div>
+
+        <!-- Right: Incoming In-Site Tickets & Faults (SLA Queue) -->
+        <div class="panel-card">
+          <h2 class="card-heading">Incoming In-Site Tickets &amp; Faults (SLA Queue)</h2>
+
+          <div class="queue-list">
+            <article class="queue-item queue-item--sky">
+              <h3 class="queue-item__title">#PP-2026-0418 &bull; &quot;Why Is My Light Off?&quot; (Congo Cross)</h3>
+              <p class="queue-item__meta">SLA Timer: 14m remaining &bull; Priority: High</p>
+              <button type="button" class="btn-sky-xs" data-ticket="PP-2026-0418">
+                Post In-Site Reply
+              </button>
+            </article>
+
+            <article class="queue-item queue-item--amber">
+              <h3 class="queue-item__title">#FLT-2026-0912 &bull; Sparking Pole (Wilkinson Rd — 14 Confirms)</h3>
+              <p class="queue-item__meta">Crowd-Verified Hazard &bull; Dispatch: Crew En Route</p>
+              <button type="button" class="btn-amber-xs" data-ticket="FLT-2026-0912">
+                Update &amp; Notify
+              </button>
+            </article>
+
+            <article class="queue-item queue-item--slate">
+              <h3 class="queue-item__title">#CNT-2026-0194 &bull; Contact Inquiry (Shared Meter Info)</h3>
+              <p class="queue-item__meta">Status: Replied In-Site &bull; Logged to Audit Trail</p>
+              <p class="queue-item__sub">
+                Payment Verification Queue: 3 Orange Money / AfriMoney items ready for review.
+              </p>
+            </article>
+          </div>
+        </div>
+
+      </section>
+
+      <!-- Bottom Dark Immutable Audit Log -->
+      <section class="audit-card" aria-labelledby="audit-heading">
+        <h2 id="audit-heading" class="audit-card__title">
+          Immutable Operator Audit Log (Append-Only Record)
+        </h2>
+
+        <div id="auditEntries" class="audit-list">
+          <p class="audit-line">[12:41:08 GMT] OP_KROMA_04 (Grid Dispatcher) &rarr; Replied to Ticket #PP-2026-0418 (Congo Cross feeder overload)</p>
+          <p class="audit-line">[12:35:40 GMT] OP_KROMA_04 (Grid Dispatcher) &rarr; Broadcast 15-Min Cut-Off Warning on Feeder LMA-007</p>
+          <p class="audit-line">[12:18:12 GMT] OP_BILL_09 (Revenue Officer) &rarr; Verified Token Receipt #RCP-2026-88412 (250.00 SLE)</p>
+          <p class="audit-line">[11:54:02 GMT] SYS_GUARD (Automated Rule) &rarr; Tier 1 Hospital Shield check passed (Connaught &amp; Ola During)</p>
+        </div>
+
+        <p class="audit-footer">
+          Integrity Lock Active: Entries cannot be edited or deleted by operators; full accountability for EDSA &amp; capstone review.
+        </p>
+      </section>
+
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <span class="footer-logo-icon" aria-hidden="true">&#9889;</span>
+          <span class="footer-brand__name">EDSA PowerPulse</span>
+        </div>
+
+        <nav class="footer-links" aria-label="Footer Navigation">
+          <a href="../Index/index.html">Home</a>
+          <span>&bull;</span>
+          <a href="../Features/features.html">Features</a>
+          <span>&bull;</span>
+          <a href="../Payments/payments.html">Payments</a>
+          <span>&bull;</span>
+          <a href="../Grid/grid.html">Grid &amp; Maintenance</a>
+          <span>&bull;</span>
+          <a href="../Contact/contact.html">Contact</a>
+          <span>&bull;</span>
+          <a href="./staff.html">Staff Control Panel</a>
+        </nav>
+      </div>
+
+      <hr class="footer-divider" />
+
+      <p class="footer-credit">
+        Platform Powered by EDSA ICT. Developed by Joseph Lawrence Kromanson &mdash; Capstone Project.
+      </p>
+    </div>
+  </footer>
+
+  <script>
+    const broadcastForm = document.getElementById('broadcastForm');
+    const targetFeeder = document.getElementById('targetFeeder');
+    const alertType = document.getElementById('alertType');
+    const alertMessage = document.getElementById('alertMessage');
+    const surgeGuardBtn = document.getElementById('surgeGuardBtn');
+    const auditEntries = document.getElementById('auditEntries');
+
+    function currentGmtTime() {
+      const now = new Date();
+      return now.toISOString().slice(11, 19) + ' GMT';
+    }
+
+    function appendAudit(entryText) {
+      const p = document.createElement('p');
+      p.className = 'audit-line';
+      p.textContent = `[${currentGmtTime()}] ${entryText}`;
+      auditEntries.prepend(p);
+    }
+
+    broadcastForm.addEventListener('submit', (e) => {
+      e.preventDefault();
+      appendAudit(`OP_KROMA_04 (Grid Dispatcher) -> Broadcast ${alertType.value} on ${targetFeeder.value}`);
+      alert(`Broadcast Published: ${alertType.value} for ${targetFeeder.value}`);
+    });
+
+    surgeGuardBtn.addEventListener('click', () => {
+      appendAudit(`SYS_GUARD (Surge Shield) -> Dispatched 2-Min Surge Stabilization Guard on ${targetFeeder.value}`);
+      alert(`2-Minute Surge Guard sent to ${targetFeeder.value}.`);
+    });
+
+    document.querySelectorAll('[data-ticket]').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const id = btn.dataset.ticket;
+        appendAudit(`OP_KROMA_04 (Grid Dispatcher) -> Updated & replied on Ticket #${id}`);
+        alert(`In-site action logged for Ticket #${id}.`);
+      });
+    });
+  </script>
+
+</body>
+</html>
